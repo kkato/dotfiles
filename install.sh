@@ -33,5 +33,6 @@ link .codex/AGENTS.md
 link .codex/AGENTS.md .claude/CLAUDE.md
 link .claude/settings.json
 link .claude/statusline.sh
+bash "$DOTFILES_DIR/scripts/configure-codex-statusline.sh"
 
 echo "Done. Run: source ~/.zshrc"
