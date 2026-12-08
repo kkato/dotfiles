@@ -19,19 +19,20 @@ command -v codex &>/dev/null || curl -fsSL https://chatgpt.com/codex/install.sh 
 
 # シンボリックリンク（既存ファイルは上書き）
 link() {
-    mkdir -p "$(dirname "$HOME/$1")"
-    rm -rf "$HOME/$1"
-    ln -s "$DOTFILES_DIR/$1" "$HOME/$1"
-    echo "Linked: ~/$1"
+    local target="${2:-$1}"
+    mkdir -p "$(dirname "$HOME/$target")"
+    rm -rf "$HOME/$target"
+    ln -s "$DOTFILES_DIR/$1" "$HOME/$target"
+    echo "Linked: ~/$target"
 }
 
 link .zshrc
 link .gitconfig
 link .config/starship.toml
-link .claude/CLAUDE.md
+link .codex/AGENTS.md
+link .codex/AGENTS.md .claude/CLAUDE.md
 link .claude/settings.json
 link .claude/statusline.sh
-link .claude/hooks
 link .claude/skills
 link .codex/config.toml
 

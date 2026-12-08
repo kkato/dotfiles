@@ -1,37 +1,4 @@
 {
-  "permissions": {
-    "allow": [
-      "Read",
-      "WebFetch",
-      "WebSearch",
-      "Search"
-    ],
-    "deny": [
-      "Read(.env)",
-      "Read(.env.*)",
-      "Read(.envrc)",
-      "Read(~/.ssh/**)",
-      "Read(~/.gnupg/**)",
-      "Read(~/.aws/credentials)",
-      "Read(~/.config/gh/hosts.yml)",
-      "Edit(~/.ssh/**)",
-      "Edit(~/.gnupg/**)"
-    ]
-  },
-  "hooks": {
-    "PreToolUse": [
-      {
-        "matcher": "Bash",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "~/.claude/hooks/check-branch-base.sh",
-            "statusMessage": "ブランチのベースを確認中..."
-          }
-        ]
-      }
-    ]
-  },
   "statusLine": {
     "type": "command",
     "command": "~/.claude/statusline.sh",
@@ -42,7 +9,6 @@
     "code-review@claude-plugins-official": true,
     "claude-code-setup@claude-plugins-official": true,
     "example-skills@anthropic-agent-skills": true,
-    "slack@claude-plugins-official": true,
     "eli5@claude-community": true
   },
   "extraKnownMarketplaces": {
