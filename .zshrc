@@ -21,9 +21,3 @@ fi
 
 # kubectl
 command -v kubectl &>/dev/null && source <(kubectl completion zsh)
-
-# Haskell (ghcup)
-[ -f "$HOME/.ghcup/env" ] && source "$HOME/.ghcup/env"
-
-# 個人設定
-[ -f "$HOME/.zshrc.local" ] && source "$HOME/.zshrc.local"

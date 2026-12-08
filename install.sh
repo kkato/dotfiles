@@ -34,6 +34,5 @@ link .codex/AGENTS.md .claude/CLAUDE.md
 link .claude/settings.json
 link .claude/statusline.sh
 link .claude/skills
-link .codex/config.toml
 
 echo "Done. Run: source ~/.zshrc"
