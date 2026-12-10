@@ -29,6 +29,7 @@ link() {
 link .zshrc
 link .gitconfig
 link .config/starship.toml
+link .config/ghostty/config
 link .codex/AGENTS.md
 link .codex/AGENTS.md .claude/CLAUDE.md
 link .claude/settings.json
